@@ -3,7 +3,7 @@
 Python 3.13, standard library only, no network.
 """
 
-TIP = "Tip: Pressing snooze does not skip the level, it just respawns you in the same room with less health and the same laundry."
+TIP = "Tip: Headphones with nothing playing shrink your aggro radius, and hallway eye contact starts unskippable dialogue."
 
 
 def main():

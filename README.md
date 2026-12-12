@@ -6,7 +6,7 @@
 
 One loading screen tip for real life, written as a single sentence of at most 25 words. The program checks the word count and the single sentence rule before printing the tip, so the entry always matches the brief.
 
-> Tip: Pressing snooze does not skip the level, it just respawns you in the same room with less health and the same laundry.
+> Tip: Headphones with nothing playing shrink your aggro radius, and hallway eye contact starts unskippable dialogue.
 
 ## Run
 
