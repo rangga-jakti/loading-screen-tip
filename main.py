@@ -1,18 +1,16 @@
-"""Funniest Loading Screen Tip for Real Life: one tip, at most 25 words.
+"""Funniest Loading Screen Tip for Real Life: one tip, one sentence.
 
-Python 3.13, standard library only, no network. Prints the tip.
+Python 3.13, standard library only, no network.
 """
 
-TIP = (
-    "Tip: Pressing snooze does not skip the level, it just respawns you "
-    "in the same room with less health and the same laundry."
-)
+TIP = "Tip: Pressing snooze does not skip the level, it just respawns you in the same room with less health and the same laundry."
 
 
 def main():
-    words = len(TIP.split())
-    assert words <= 25, f"tip is {words} words, over the 25 word limit"
-    assert TIP.count(".") == 1, "tip must be a single sentence"
+    words = TIP.split()
+    assert len(words) <= 25, f"tip is {len(words)} words, over the 25 word limit"
+    sentences = [part for part in TIP.split(".") if part.strip()]
+    assert len(sentences) == 1, "tip must be a single sentence"
     print(TIP)
 
 
