@@ -8,6 +8,8 @@ One loading screen tip for real life, written as a single sentence of at most 25
 
 > Tip: Headphones with nothing playing shrink your aggro radius, and hallway eye contact starts unskippable dialogue.
 
+The angle is social stealth as a game system: silent headphones are camouflage that shrinks your aggro radius, and one moment of hallway eye contact locks you into dialogue with no skip button.
+
 ## Run
 
 ```sh

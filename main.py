@@ -1,6 +1,8 @@
 """Funniest Loading Screen Tip for Real Life: one tip, one sentence.
 
-Python 3.13, standard library only, no network.
+Python 3.13, standard library only, no network. The tip treats everyday
+social stealth as game mechanics: silent headphones shrink your aggro
+radius, while hallway eye contact starts dialogue you cannot skip.
 """
 
 TIP = "Tip: Headphones with nothing playing shrink your aggro radius, and hallway eye contact starts unskippable dialogue."
